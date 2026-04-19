@@ -1,0 +1,8 @@
+{
+  "name": "CivicLens",
+  "description": "A comprehensive voter transparency tool to identify elected officials, understand their roles, and track legislative activity.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

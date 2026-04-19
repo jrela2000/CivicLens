@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-fed-blue: #003366;
+  --color-state-green: #1B5E20;
+  --color-local-purple: #4A148C;
+  
+  --color-bg: #F8F9FA;
+  --color-surface: #FFFFFF;
+  --color-border: #DEE2E6;
+  --color-text-main: #212529;
+  --color-text-muted: #6C757D;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-bg)] text-[var(--color-text-main)] font-sans antialiased;
+  }
+}
+
+.gov-card {
+  @apply bg-[var(--color-surface)] border border-[var(--color-border)] rounded-lg shadow-sm overflow-hidden transition-all duration-200 hover:shadow-md;
+}
+
+.section-label {
+  @apply text-xs font-bold uppercase tracking-widest text-[var(--color-text-muted)] border-l-2 pl-3;
+}
+
+.fed-accent { @apply border-t-4 border-[var(--color-fed-blue)]; }
+.state-accent { @apply border-t-4 border-[var(--color-state-green)]; }
+.local-accent { @apply border-t-4 border-[var(--color-local-purple)]; }
+
+.btn-primary {
+  @apply bg-[var(--color-fed-blue)] text-white font-semibold py-2 px-4 rounded-md hover:opacity-90 transition-all active:scale-95;
+}
+
+.sticky-header {
+  @apply sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-[var(--color-border)];
+}
